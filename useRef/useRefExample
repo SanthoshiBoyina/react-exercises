@@ -1,0 +1,21 @@
+import {useRef} from 'react';
+import './App.css';
+
+function App() {
+  const refCount = useRef(0);
+
+  const handleChange = () => {
+    refCount.current++;
+
+    console.log("ref count", refCount.current);
+  }
+
+  return (
+    <>
+      count is {refCount.current}
+      <button onClick={handleChange}> Increment </button>
+    </>
+  );
+}
+
+export default App;
